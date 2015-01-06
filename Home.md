@@ -17,4 +17,4 @@ Demo app is developed and you can download it from
  - [APK](http://hesk.imusictech.net/unity/json/interview.apk)
 
 Development tools:
- - [bullet effect](http://answers.unity3d.com/questions/129516/shoot-bullet-along-the-ray-cast.html(
+ - [bullet effect](http://answers.unity3d.com/questions/129516/shoot-bullet-along-the-ray-cast.html)
